@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Итоговый тест по UX/UI</title>
+<meta name="claude:search" content="Учебный тест на русском языке по основам UX/UI дизайна: 25 простых вопросов с выбором ответа, оценка по пятибалльной шкале и в процентах, разбор правильных и неправильных ответов. Оформлен в стиле лекций курса (фиолетовая палитра, шрифт Inter), есть крупный шрифт и высокий контраст для людей с особенностями здоровья. Викторина, квиз, экзамен.">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700;800&display=swap&subset=cyrillic" rel="stylesheet">
+<style>
+:root{--bg:#F6F4F7;--card:#F3ECFA;--surface:#fff;--ink:#1F1A2B;--mute:#6B6478;--brand:#561F6E;--accent:#B52D74;--line:#DCCFE6;--ok:#1B6B3A;--okbg:#E3F3E8;--bad:#9B1C1C;--badbg:#FBE7E7;--onbrand:#fff;
+box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#17121C;--card:#2A2033;--surface:#211A29;--ink:#F3EEF7;--mute:#B9AFC6;--brand:#C79BE0;--accent:#F08CBC;--line:#43364F;--ok:#8EDCA8;--okbg:#17301F;--bad:#FFA3A3;--badbg:#3A1B1B;--onbrand:#1F1A2B}}
+:root[data-theme="dark"]{--bg:#17121C;--card:#2A2033;--surface:#211A29;--ink:#F3EEF7;--mute:#B9AFC6;--brand:#C79BE0;--accent:#F08CBC;--line:#43364F;--ok:#8EDCA8;--okbg:#17301F;--bad:#FFA3A3;--badbg:#3A1B1B;--onbrand:#1F1A2B}
+html{scroll-padding-top:env(safe-area-inset-top,0px);font-size:100%}
+html[data-contrast="high"]{--bg:#000;--card:#000;--surface:#000;--ink:#fff;--mute:#fff;--brand:#FFE600;--accent:#FFE600;--line:#fff;--ok:#7CFF9B;--okbg:#000;--bad:#FF8A8A;--badbg:#000;--onbrand:#000}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:Inter,"Segoe UI",Arial,sans-serif;line-height:1.55;font-size:1.0625rem}
+.wrap{max-width:820px;margin:0 auto;padding:24px 20px 48px}
+.eyebrow{color:var(--brand);font-weight:700;font-size:.8rem;letter-spacing:.04em;text-transform:uppercase;margin:0}
+h1{font-size:clamp(1.7rem,5vw,2.4rem);font-weight:800;line-height:1.15;margin:.35em 0 .2em;display:inline-block;padding-bottom:.25em;border-bottom:4px solid var(--accent)}
+.sub{color:var(--mute);margin:.6em 0 1.4em}
+.card{background:var(--card);border:2px solid var(--line);border-radius:20px;padding:20px 22px;margin-bottom:16px}
+.card h2{margin:0 0 .5em;font-size:1.2rem;color:var(--brand)}
+.tools{display:flex;flex-wrap:wrap;gap:10px;margin:0 0 18px}
+button,.btn{font:inherit;font-weight:700;border-radius:14px;border:2px solid var(--brand);padding:12px 20px;min-height:48px;cursor:pointer;background:var(--surface);color:var(--brand)}
+button.primary{background:var(--brand);color:var(--onbrand)}
+button:disabled{opacity:.45;cursor:not-allowed}
+:focus-visible{outline:4px solid var(--accent);outline-offset:3px}
+table{width:100%;border-collapse:collapse}
+th,td{text-align:left;padding:8px 10px;border-bottom:1px solid var(--line)}
+th{color:var(--mute);font-size:.85rem;text-transform:uppercase}
+.bar{height:12px;background:var(--line);border-radius:99px;overflow:hidden;margin:6px 0 20px}
+.bar i{display:block;height:100%;background:var(--brand);transition:width .25s}
+.top{display:flex;justify-content:space-between;gap:12px;font-weight:700;color:var(--brand)}
+fieldset{border:0;padding:0;margin:0}
+legend{font-size:1.3rem;font-weight:700;line-height:1.4;margin-bottom:14px;padding:0}
+legend:focus{outline:none}
+.opt{display:flex;gap:14px;align-items:flex-start;background:var(--surface);border:2px solid var(--line);border-radius:16px;padding:14px 16px;margin-bottom:10px;cursor:pointer;min-height:56px}
+.opt:hover{border-color:var(--brand)}
+.opt input{width:24px;height:24px;margin:2px 0 0;accent-color:var(--brand);flex:none}
+.opt:has(input:checked){border-color:var(--brand);background:var(--card);box-shadow:inset 0 0 0 2px var(--brand)}
+.nav{display:flex;justify-content:space-between;gap:12px;margin-top:18px;flex-wrap:wrap}
+.foot{margin-top:28px;padding-top:12px;border-top:1px solid var(--line);color:var(--mute);font-size:.85rem}
+.score{text-align:center}
+.big{font-size:clamp(3rem,14vw,5rem);font-weight:800;color:var(--brand);line-height:1}
+.pill{display:inline-block;padding:4px 12px;border-radius:99px;font-weight:700;font-size:.9rem;border:2px solid currentColor}
+.r{border-radius:16px;padding:14px 16px;margin-bottom:12px;border:2px solid var(--line);background:var(--surface)}
+.r.ok{border-color:var(--ok);background:var(--okbg)}
+.r.no{border-color:var(--bad);background:var(--badbg)}
+.r .st{font-weight:800}
+.r.ok .st{color:var(--ok)}
+.r.no .st{color:var(--bad)}
+.r p{margin:.3em 0}
+.hide{display:none}
+@media (prefers-reduced-motion:reduce){*{transition:none!important}}
+@media print{.tools,.nav,button{display:none}}
+</style>
+</head>
+<body>
+<div class="wrap">
+<p class="eyebrow">Введение в UX/UI / Итоговый тест</p>
+<h1>Проверим, что мы запомнили</h1>
+<p class="sub">25 простых вопросов по темам 1–8. Времени достаточно: торопиться не нужно.</p>
+<div class="tools" role="group" aria-label="Настройки отображения">
+<button type="button" id="fm" aria-label="Уменьшить шрифт">А−</button>
+<button type="button" id="fp" aria-label="Увеличить шрифт">А+</button>
+<button type="button" id="hc" aria-pressed="false">Высокий контраст</button>
+</div>
+<main id="app" aria-live="polite"></main>
+</div>
+<script>
+var Q=[
+["Что означает UX?",["Опыт пользователя: как устроен путь к цели","Только цвет и шрифты","Программу для рисования"],0],
+["Что относится к UI?",["Количество шагов до оплаты","Цвет, шрифт и кнопки на экране","Интервью с пользователями"],1],
+["Что значит «доступность» интерфейса?",["Он работает только на новых телефонах","Он учитывает разные возможности людей","Он сделан в ярких цветах"],1],
+["Интерфейс оценивают по 8 вопросам. За каждый вопрос можно поставить 0, 1 или 2 балла. Сколько баллов получится, если по всем вопросам поставить по 2 балла?",["8","10","16","20"],2],
+["Какой контраст нужен обычному тексту?",["Не ниже 4,5 : 1","Не ниже 1,5 : 1","Не ниже 1 : 1","Контраст не важен"],0],
+["Какие значки в меню понятнее?",["Мелкие значки без слов","Только цвет без значка","Значок вместе с подписью"],2],
+["Интерфейс набрал 15 баллов из 16 возможных. Чем больше баллов, тем удобнее интерфейс. Какой он?",["Неудобный","Удобный","Совсем непригодный для работы"],1],
+["Что такое референс?",["Чужой макет, который копируют целиком","Пример, который помогает изучить решение","Название цветовой схемы"],1],
+["Что такое мудборд?",["Доска настроения: цвета, шрифты, образцы экранов","Таблица с баллами","Список горячих клавиш"],0],
+["Где можно искать референсы?",["В калькуляторе","В антивирусе","На Dribbble и Behance"],2],
+["Какую программу курс выбрал для макетов?",["Word","Excel","Paint","Figma"],3],
+["Чем удобна Figma?",["Работает только без интернета","Работает в браузере, можно работать вместе","В ней нельзя делать прототипы"],1],
+["Для чего нужны программные средства дизайнера?",["Придумывать, рисовать и передавать интерфейс","Только печатать документы","Только хранить фотографии"],0],
+["Где должны лежать текст, фигуры и картинки в макете?",["Снаружи рамки","Где угодно на холсте","Внутри Frame"],2],
+["Какая клавиша создаёт Frame?",["T","R","F"],2],
+["Как вставить картинку в Figma?",["Перетащить файл или нажать Ctrl + V","Набрать её текстом","Картинки вставлять нельзя"],0],
+["Что такое HEX?",["Название шрифта","Код цвета вида #561F6E","Размер кнопки"],1],
+["Какая модель цвета нужна для печати?",["RGB","HEX","CMYK"],2],
+["Что означает «60%» в правиле 60-30-10?",["Акцентный цвет","Цвет текста","Фоновый цвет"],2],
+["Сколько цветов обычно хватает для интерфейса?",["20","10","3–5","1"],2],
+["Сколько кейсов — основа портфолио?",["3–5","20","100"],0],
+["Что такое ТЗ?",["Палитра проекта","Документ с целями, требованиями и ограничениями","Вид кнопки"],1],
+["Что делают сразу после исследования?",["Показывают прототип","Пишут техническое задание","Защищают проект"],1],
+["Что такое wireframe?",["Каркас экрана без цвета и шрифтов","Готовый цветной макет","Итоговая презентация"],0],
+["Сколько обычно длится презентация проекта?",["3–5 минут","30 минут","Целый час"],0]
+];
+var N=Q.length,L=["А","Б","В","Г"],S={i:-1,a:[],only:false},app=document.getElementById("app"),root=document.documentElement;
+function pct(c){return Math.round(c/N*100)}
+function grade(p){return p>=80?5:p>=60?4:p>=40?3:2}
+var G={5:"Отлично",4:"Хорошо",3:"Удовлетворительно",2:"Нужно повторить"};
+function intro(){
+app.innerHTML='<section class="card"><h2>Как проходит тест</h2><ul><li>В каждом вопросе один правильный ответ.</li><li>Можно возвращаться назад и менять ответы.</li><li>Ограничения по времени нет.</li><li>В конце вы увидите оценку, проценты и разбор всех ответов.</li></ul></section>'+
+'<section class="card"><h2>Как ставится оценка</h2><table><thead><tr><th>Оценка</th><th>Результат</th></tr></thead><tbody><tr><td>5</td><td>от 80%</td></tr><tr><td>4</td><td>от 60%</td></tr><tr><td>3</td><td>от 40%</td></tr><tr><td>2</td><td>меньше 40%</td></tr></tbody></table></section>'+
+'<button class="primary" id="go">Начать тест</button>';
+document.getElementById("go").onclick=function(){S.i=0;S.a=[];quiz()};
+}
+function quiz(){
+var q=Q[S.i],p=Math.round(S.i/N*100),last=S.i===N-1;
+var h='<div class="top"><span>Вопрос '+(S.i+1)+' из '+N+'</span><span>'+S.a.filter(function(x){return x!==undefined}).length+' отвечено</span></div><div class="bar" role="progressbar" aria-valuemin="0" aria-valuemax="'+N+'" aria-valuenow="'+(S.i+1)+'"><i style="width:'+((S.i+1)/N*100)+'%"></i></div>'+
+'<section class="card"><fieldset><legend id="lg" tabindex="-1">'+q[0]+'</legend>';
+q[1].forEach(function(o,k){h+='<label class="opt"><input type="radio" name="q" value="'+k+'"'+(S.a[S.i]===k?' checked':'')+'><span><b>'+L[k]+'.</b> '+o+'</span></label>'});
+h+='</fieldset></section><div class="nav"><button id="pv"'+(S.i===0?' disabled':'')+'>← Назад</button><button class="primary" id="nx">'+(last?'Завершить тест':'Далее →')+'</button></div>';
+app.innerHTML=h;
+document.getElementById("lg").focus({preventScroll:true});
+app.querySelectorAll("input").forEach(function(r){r.onchange=function(){S.a[S.i]=+r.value}});
+document.getElementById("pv").onclick=function(){S.i--;quiz()};
+document.getElementById("nx").onclick=function(){if(last)finish();else{S.i++;quiz()}};
+}
+function finish(){
+var c=0;Q.forEach(function(q,k){if(S.a[k]===q[2])c++});
+var p=pct(c),g=grade(p),skipped=N-S.a.filter(function(x){return x!==undefined}).length;
+var h='<section class="card score"><p class="eyebrow">Ваш результат</p><div class="big">'+g+'</div><p><span class="pill">'+G[g]+'</span></p><p style="font-size:1.4rem;font-weight:700;margin:.3em 0">'+p+'%</p><p>Правильных ответов: <b>'+c+'</b> из '+N+(skipped?'. Без ответа: '+skipped+' (засчитаны как неверные).':'.')+'</p></section>'+
+'<div class="tools"><button id="flt" aria-pressed="false">Показать только ошибки</button><button class="primary" id="rt">Пройти заново</button></div><h2 style="color:var(--brand)">Разбор ответов</h2>';
+Q.forEach(function(q,k){
+var u=S.a[k],ok=u===q[2];
+h+='<article class="r '+(ok?'ok':'no')+'" data-ok="'+(ok?1:0)+'"><p class="st">'+(ok?'✓ Верно':'✗ Неверно')+' · Вопрос '+(k+1)+'</p><p><b>'+q[0]+'</b></p><p>Ваш ответ: '+(u===undefined?'нет ответа':L[u]+'. '+q[1][u])+'</p>'+(ok?'':'<p>Правильный ответ: <b>'+L[q[2]]+'. '+q[1][q[2]]+'</b></p>')+'</article>'});
+app.innerHTML=h;window.scrollTo(0,0);
+document.getElementById("rt").onclick=function(){intro();window.scrollTo(0,0)};
+document.getElementById("flt").onclick=function(e){
+S.only=!S.only;e.target.setAttribute("aria-pressed",S.only);e.target.textContent=S.only?"Показать все ответы":"Показать только ошибки";
+app.querySelectorAll(".r").forEach(function(a){a.classList.toggle("hide",S.only&&a.dataset.ok==="1")})};
+S.only=false;
+}
+var fs=100;
+function setFs(d){fs=Math.max(85,Math.min(160,fs+d));root.style.fontSize=fs+"%"}
+document.getElementById("fm").onclick=function(){setFs(-10)};
+document.getElementById("fp").onclick=function(){setFs(10)};
+document.getElementById("hc").onclick=function(e){
+var on=root.getAttribute("data-contrast")!=="high";
+if(on)root.setAttribute("data-contrast","high");else root.removeAttribute("data-contrast");
+e.target.setAttribute("aria-pressed",on)};
+intro();
+</script>
+</body>
+</html>
